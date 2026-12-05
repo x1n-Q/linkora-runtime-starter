@@ -14,6 +14,15 @@ This repository demonstrates:
 > [!WARNING]
 > Contract v2 is a preview. Linkora can discover this provider today, and the generic execution path has passed the isolated QA POC, but production project execution has not migrated to v2. Expect contract changes before the SDK is frozen.
 
+## Marketplace listing
+
+This repository is a development starter, not the Marketplace catalog. Keep
+your source and releases here, then submit the module manifest to the public
+[Linkora Module Registry](https://github.com/x1n-Q/linkora-module-registry).
+After the registry pull request is approved and merged, Linkora Marketplace
+will list the runtime as Community without requiring a Linkora Mobile code
+change. The Community warning remains visible to users.
+
 ## Quick start
 
 Requirements: JDK 17 and Android SDK 37.
